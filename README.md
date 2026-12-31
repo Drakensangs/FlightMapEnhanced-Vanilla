@@ -15,6 +15,8 @@ Dhask's FlightMap for World of Warcraft 1.12.1 with the following enhancements/c
 
 [**ClassicAPI**](https://github.com/brues-code/ClassicAPI) is recommended if you want to be able to see all the zone entries for The Barrens & Feralas as it removes the 1.12.1 30 line tooltip cap.
 
+Type /flightmap or /fmap to open up the options menu after toggling the minimap button off.
+
 ## 👨‍💻 **Authors**
 
 Original addon: Dhask; 
